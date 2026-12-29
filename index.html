@@ -11,13 +11,7 @@
 <div class="row"><span id="count" role="status" class="m" style="flex:1"></span><button class="small" id="dlv">Download these results</button><button class="small" id="dla">Download full list (CSV)</button></div>
 <div id="out"></div></main>
 <div id="tray" hidden></div><dialog id="dlg"></dialog>
-<script>
-fetch('companies.csv').then(r => r.text()).then(t => {
-  window.CSV = t;
-  const s = document.createElement('script');
-  s.src = 'script.js';
-  document.body.appendChild(s);
-});
-</script>
+<script src="data.js"></script>
+<script src="script.js"></script>
 </body></html>
   
