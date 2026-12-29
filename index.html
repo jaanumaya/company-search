@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Company search: find the right company</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body><main>
+<h1>Find the right company, even if you misspell it</h1>
+<p class="m">Search by current name, old name or company number. <span id="total"></span></p>
+<input id="q" type="search" aria-label="Company name, old name or number" placeholder="Company name or number" autocomplete="off" maxlength="150">
+<div class="row"><select id="state" aria-label="State"><option value="">All states</option></select><select id="status" aria-label="Status"><option value="">All statuses</option></select><button id="clear">Clear all</button></div>
+<div class="row"><span id="count" role="status" class="m" style="flex:1"></span><button class="small" id="dlv">Download these results</button><button class="small" id="dla">Download full list (CSV)</button></div>
+<div id="out"></div></main>
+<div id="tray" hidden></div><dialog id="dlg"></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
+  
