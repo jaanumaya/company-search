@@ -1,0 +1,22 @@
+:root{--bg:#f3f5f8;--card:#fff;--ink:#14213d;--mute:#5a6478;--line:#d5dae4;--acc:#2743c9;--hit:#ffe58a;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1522;--card:#182033;--ink:#eef1f8;--mute:#a5aec2;--line:#2e3a54;--acc:#9db0ff;--hit:#665200}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Public Sans",system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:820px;margin:auto;padding:24px 16px 120px}
+h1{font:700 clamp(28px,6vw,44px)/1.1 "Bricolage Grotesque",system-ui;margin:16px 0 8px}
+p{margin:4px 0}.m{color:var(--mute);font-size:14px}
+input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:10px 12px;max-width:100%}
+button{cursor:pointer}button:hover{border-color:var(--acc)}:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+#q{width:100%;font-size:18px;padding:16px;border:2px solid var(--ink);margin-top:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}.row select{flex:1 1 140px}
+article{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--s);border-radius:8px;padding:14px 16px;margin:10px 0}
+h2{font-size:18px;margin:0}mark{background:var(--hit);color:inherit}
+.st{color:var(--s);font-weight:600}
+.Active{--s:#16804a}.Strike{--s:#c4362f}.Under{--s:#b46a00}.Amalgamated{--s:#7b55c7}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:6px 12px;margin:10px 0}
+dt{color:var(--mute);font-size:13px}dd{margin:0;font-weight:600;font-variant-numeric:tabular-nums}
+.twin{border:1px dashed var(--acc);border-radius:8px;padding:8px 12px;font-size:14px;margin:8px 0}
+.small{padding:5px 10px;font-size:14px}
+#tray{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:2px solid var(--ink);padding:8px 16px}
+dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:12px;width:min(760px,96vw);padding:16px}
+.scroll{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}td,th{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;min-width:110px}
+tr.diff td{background:color-mix(in srgb,var(--hit) 45%,transparent)}
